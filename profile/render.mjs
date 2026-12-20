@@ -1,11 +1,12 @@
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, unlink, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import * as simpleIcons from "simple-icons";
 import subsetFont from "subset-font";
+import { composeCycle } from "./theme-cycle.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const config = JSON.parse(await readFile(resolve(root, "profile/config.json"), "utf8"));
@@ -203,24 +204,9 @@ async function fontFaceCss(regularChars, boldChars = "") {
 async function svgWrap({ width, height, title, theme, regularText, boldText = "", css, body }) {
   const fonts = await fontFaceCss(regularText, boldText);
   const t = config.theme[theme];
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(title)}">
-  <title>${esc(title)}</title>
-  <style>
-    ${fonts}
-    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
-    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
-    ${css}
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-      }
-    }
-  </style>
-  <rect x="0.75" y="0.75" width="${width - 1.5}" height="${height - 1.5}" rx="14" fill="${t.card}" stroke="${t.border}" stroke-width="1.5"/>
-  ${body}
-</svg>
-`;
+  const bg = `<rect x="0.75" y="0.75" width="${width - 1.5}" height="${height - 1.5}" rx="14" fill="${t.card}" stroke="${t.border}" stroke-width="1.5"/>`;
+  // Not a finished svg yet: composeCycle() merges the light and dark parts into one file.
+  return { width, height, title, fonts, css, bg, body };
 }
 
 // ---------- Data loading ----------
@@ -1362,8 +1348,9 @@ async function renderFooter(theme) {
 }
 
 // ---------- README generator ----------
+// Each card is one svg that alternates light and dark by itself (see theme-cycle.mjs).
 function picture(name, alt, width) {
-  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img alt="${esc(alt)}" src="profile/cards/${name}-light.svg" width="${width}"></picture>`;
+  return `<img alt="${esc(alt)}" src="profile/cards/${name}.svg" width="${width}">`;
 }
 
 function buildReadme() {
@@ -1416,8 +1403,8 @@ function buildReadme() {
 await mkdir(outDir, { recursive: true });
 const written = [];
 
-for (const theme of ["light", "dark"]) {
-  const cards = [
+async function renderAll(theme) {
+  return [
     ["header", await renderHeader(theme)],
     ["about", await renderAbout(theme)],
     ["stack", await renderStack(theme)],
@@ -1429,11 +1416,21 @@ for (const theme of ["light", "dark"]) {
     ...await Promise.all(config.links.map(async (l, i) => [`link-${slugify(l.label)}`, await renderLink(l, i, theme)])),
     ["footer", await renderFooter(theme)],
   ];
-  for (const [name, svg] of cards) {
-    const file = resolve(outDir, `${name}-${theme}.svg`);
-    await writeFile(file, svg, "utf8");
-    written.push(`${name}-${theme}.svg (${Math.round(svg.length / 1024)} KB)`);
-  }
+}
+
+const lightCards = await renderAll("light");
+const darkCards = new Map(await renderAll("dark"));
+
+for (const [name, lightCard] of lightCards) {
+  const svg = composeCycle(lightCard, darkCards.get(name));
+  await writeFile(resolve(outDir, `${name}.svg`), svg, "utf8");
+  written.push(`${name}.svg (${Math.round(svg.length / 1024)} KB)`);
+}
+
+// Remove cards from older runs (the old -light / -dark files, or a renamed project).
+const keep = new Set(lightCards.map(([name]) => `${name}.svg`));
+for (const file of await readdir(outDir)) {
+  if (file.endsWith(".svg") && !keep.has(file)) await unlink(resolve(outDir, file));
 }
 
 await writeFile(resolve(root, "README.md"), buildReadme(), "utf8");

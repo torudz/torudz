@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 214" width="630" height="214" role="img" aria-label="Lunaris — Game server source for a Dragon Ball online game.">
+  <title>Lunaris — Game server source for a Dragon Ball online game.</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAtoABAAAAAAFzgAAAsMAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjobHhyJTAZgP1NUQVReAIEkEQgKlxySHgteAAE2AiQDgTgEIAWEPgcgDAcbQhNRVJMGTfZlASdwe1bAq2LUJEZNLdsZTuZ9a8+Qhc9bqY9/jDONPo2H7/ejnXvfXxdEvTEkaOp1O8SNDJ1moWhSCcU1FOrKtwDnajYJlrRpKWZBxHvqQSrgRbWcS8/U4VyQF9de/wPAQp03Nz/bvqhRptLRkSapIF48SJEHX8zPoic1v4lK/hcy1UFCzP41/Wb35ZKbvZLLHTVHL6rpGxTykBjHoDbJb5ud/S2hXC3NUarEfSFppaumEI5BIhwOjWV/7+wlUN08VQvU2Zn93u0I0A4g2SH0fTngEQUloqJCHGkQZ66IO3eEQCtv3mjH8LG5sMcB9RsQoFWaJkxP9YARk7kJopa6N3uMZLCEdB8hzpxnTA1mOI80lzdAFBB6pS5Q2OEpiBy3QOyb8+LHX6BgYRXY/+WzYmarQs25dATrzYrML/lZPsprjIWZXkoazqTh3+TNiPRbfBHraCErkivZsyIr4gc/vXTbNiuYVclGINgjthiE8PU6+Qs1WyxiUbkA/DODBy/kbPtIC6yQriWcn3gP+L1MqbppJ2mdMtfxpQV2kyGtXMoSzp4ug7lUg2JjpQmixkIryiCkOTpPnYlF/0IxJBvMWDw+P8vPJM206djMsGJBt4OgZcV3iFJzBll4brwSbSuDJZCIulYnRDaYChE5kx/T4lP6924BIzTHMbnPgl2Ow7Q9AThT5KhQhhwXo2H/lKopMqIcWmXA3JAgFicJz4uPT+ITpiYdq/dhsfHkmCf8o6/0mu897YKvpgU7+BNKge4pTYspskuDu3T320YwCEepbIXSYTtmKjXSKE1WpbSZavTWDqClNE9lhdUWRRoILZavjgQkV2jel3hNQr+xe35jYd1zdXsrNGJbbDdIA6FBtdBC2TGxwjZpoNsGWhaiweyCx2rgXEorZvM2SzRSGjY6ymghMY0sjcWNR7OY9GRwaUGfmhyck3vg0kirYAN5Ic0F7LLPH8eREAOBhBbXrcNFd24HPDXblPLfZHeObzyiJNDVD/sgFzLvYDYbhNhjQD8WzMecra4xE+Cfe21IBRLC9anMYEK9CCkDVuVoFZAPFdkWcRyI57TwMjGjOMDp/aPNpMYSSWIMNtQIo5mUq1anWbuJptQwW7S9YaVaDVp13E5A3aXTNVfss9eeEObZbefXRjdXpdsVTeOBp0SopkuErYSjz78NyjGgOgfYDzYDKBiEMKTWhO44j8CEk5tlsfV1MnplxAaXvgH0tTgo+CCNj+DryTv7ibyoCnPViG6ia7RGKSpcRA4b29tzKgdblUpxqGQrOnDenHMlSSHYCEt7MPq2ezjdf3f08/pa/T6a08vzBMaAjB5kj8laWSZLb29q9fUdaWs1YOnuN3tcSor6SJqwSagiFis5qpOE7xeEgL7iWt68qh8JmHdjejVsecFeTSxSio7fI8NYgcKU7p6cHmhvjXjuZxfQKmrqaGN5EpbxwG58CWjDp45OlbqIDHyotHiLuiarYGEbCVzNzF/aN2cZk9RDKhkButh8kFfO7ChUuS4IEBooeXjO61FS17aFJTvMVnbOCd5yTOdoXVKfYfpUpBEmnq6h+hWcaCIDH7lSYWk3A4xxxb221jYDVnnlK2x+KtR8TnM6U/S9j10bUOjPb7nCyxrXMPtesu45N/kXKY0VGEdLLtktFAt52097bD3rVyAU6gylVTZvd9m408tTMzCzk+Z0uSGvY/ZDA71VHK+f1KHI7SQWHC/mC0gJ4uoYpoKwWWmTwKggJhJPaVtmOHrUbcORCL2gq2bunVqQnyx2hHqv4hR5xrL8AiF33Tpnv+ziehfdVHf2NEz9PQ4dcl5/OFxXRioowwmTD5MA41YMTrESin3TOnMO8CRQlJAbBR7zBlrQaDYNLHKC5pAiaWbM01sedXZeedpstD5nOQ+vX7/8hgqpguJad/1j+dhF7zyvaCnPSwgfNTZUVq3KjQ620MvBspBaLMx0TuCNRFdjNPMT7KN0RF9RgfW60SD84LAhXcHGhZ4Cm0hOYUg4ksRsIj1x0DgJipJYSXm0sJeUR/CmCFFLyyKYQkQ4jmBogURIHgIJkM5X3m1CZVG1FCj3HT0yTQXZiBB9VmHPVqV+vfSYkeB3fzJgtSX93g1VZWfYEpxNaD15uNuvDox7xgX6Nn2nDUuVMnLxpfZ1BSV5hU9mjk2UVCxaSCoiiYurw1OZftoLsSwnEbgISvImWVTdk2b6h6dAXhwrK4/yC1F5RJi4UBhBcV+F+8WI+vIvFbSeOMKpJRqMJKjHEu5cG7y3eJmyTMUus3G5srxro87qQ+XhYrBM2ZqbypYzki2a1DgkwRsfFB0RjQ/0CnATNU2a9w3qzNTr6tWL5SXYFwarstVQQH3RFwu8yslpG5Raty4rwLPTPRWKRL/7mYLqxkcPTYHRxQaNVip6u19pyffwdduqAMI4SIu7hbVzC0sEuDpXW6jJLWdtaIV7ZY/TnTo+6bHKuLLnk06ddiWPC8IM7duyF7bJkjueCgyjfbh3lSwSUBTkIepzA3NB1QQB/zxcI9gIOziM0VwUJHM6khB4bLB8WcaEVq2gyyS6YwPV5Wp8gCK6jHyrFn3pg+vfzQlfKCz8QQYzgb6tO6GglVr96QGR7rQ9hqKuGkkoCjpglR5NLTSM83MrdL16vrhjauhsbDfK5ogzyjhU0xIa/BfOlD1lekxeY2oYaOy0GK0xXwLkVocOiUdpFPJiFYtEmN1MfPgQ8H6vJjx26LJOxajT7FFDQ97LBaedty9mVUx2x47w/BHnaHe8yX3kZS5qtJcZ5rJWcxHcuLSrFJlljqNbxBO9E+V0OauS6iLqqSC0rVb7soOjp9zr6/NRdBKNJ5bOkQfKiJJJO+VNwg8xLb4ulwB4OfmSDOPeIfnT98p7J+E4FN6T702ytx9xCH4NuP5DyNYhQztHXv6m7r717u4+sCKhO/AbzTfacuwv8i9svVv9i5AvGQTPjTy1/MaB1YHT5KmJU5O8Y7DpZ8+WUxRLGHO8FEMv6Vtjjp2sElKXlLhiVPWik7K/vErukvNbxjhbJtdNDqbGvLsPt8JDPLLWyjUPrYk3/suJchUFBN33DjIF3k8Mako9sseWhd1WM4vtdwXGaciaq17jwpgrz9gNhX/Br4O/1qL8S/h0S2aDl1+lpNVpo0IGDguMiVhmiWzwlAy+Nhr5pTQsCJHn/bN8fLP9/bN9fbLALIQAGkV1SVFssQ9YxGPiHyfK41bq2AW0iIeFS6mekyKgmz+zHDsKsA9yGesQq3X04BTWN/6gWGwbnxUjr4jJBU8aw7wjQG7kCo3LH5aotL/bs+xX8OX1gS3x3X9+8cvf6W/y0sh+gkYMIOCPpz8P9mCr3wFArnRlneYTFEEhGCEaBkk6rm0bSQfgC4N5IYARmnk+SKnwNixCy7A1Cf/7Hra+xv+tDFjXA4AeLMM+quhDZwP//xqjrfbfQ0jPV7E6Av79MkCAlVazd46tSayYntTGkralygHw0F9iOfH23nKG6Nlyltaa5ZwoVctteBq7zFaEgPUIaOc6iJsiQKo2if+fUoMHuzVrZNJkFDOTBrXKGVSqVa2G2WiVzAZrY1KrSbtxmjVpFi1bpWodGpi00avUpl2tZk0kCWIkiBev75OcLUidNWimc6QGy1y8a6n3C3YcolmLKdpM1LfK4ihJkluDyj5sOUnWFpfUqVSumzRIB9CaOmtjsbApk8xaSkkZYm8p1Wp7a3YoE6P8aR8pdoHRxpqbE4513bm6EgkgVL8bbz63HA==) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQQABAAAAAACDQAAAO3AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAZBEICoRgg3ULGgABNgIkAzAEIAWEJgcgDAcblwbInoWxe6LEVkxidUbRL+KUCCqbVVaPpJCmtQcAc0DwSOzqnhAWDOeZTGLv4K+130PMj69iiO58sz1cUqYyZA3NSoT+B1CH3WWF+f98/u8d3z8DCWxs8DDjaE7cy6K1LaAy3BQVveKOj0mdqLBh7PIiT0SgDUiSUAh1LSFQGmNey/Y7+mLQrQbbDgKlxSxaKzYTp2/hCgwi9t/XS0Dvr9LdYVacftZOCboRFmqA5j4NSQiFWjo4dauTOulgYDdveRxJEutBokXXDmt33QjgQROQxeatnyK/YMyeAC0P/PAFqUpfY4IOITQlDNGKKVovOimHW3DK+Vullv7CEO0KIcUAgECCaKRu0sEg/QESCgzRJugkszcwANq+ncBnS15FE7lNhmr81r3mIXe7021uLeBDQ2y7/qANRgAtvIDPZN+QhkjOsCzGJRGNsbkcNow/2p/rudblgM7ncc0XOcc175edd0eUX3yRN30mlVHOuvrTAzd9EVF2ul39Xo5clNGVslzP8vJrmgSKaz4uDX8oFTDrhcqoPqbz+efj8l1vZWrv4zO9Sw/8nUhfY+0B5d1vl2XnTVe/teSAn8+IjrKmTBQ5Xf2R6xM/8elpnV7F3kfupsfV3Sd9fcWJCgx/rQOOSfvCxeTO47zpOj47Gjjq3uOSlQ2EdxPk4ea4Rp92Lq/JLXKu9b76Zso0H/jOfd3uiXPGPz99Ln91lKfM2wJee3izuJI/XZXIhQKnLAXr1V5+KZg2XieQRuUt1vX4JXmR2C1PwWRz3RFMmWPpdOa/mi34Gj/24tHtWke0D9rF48/GEGO1HG7b/gr60+SKW1mcn407eo7pOnx3b6iUKgC3dcpFGCVO43KVSOiSx08T6BAD95rq9YkTXyrnbanSjoY8KFo5DtgdpLnFIIWkBWlprTn6lxOOGlr9f7MofoJvPn78brD91x/+0+pt49NhxS9CQwLB/fengysEWwdO0EIvttPBMhayUGn64Mc6rPD+E+BrgbabNL2qMdRuhYSsoxC1Frr9GInDGJ/ipKlbXFjqTlxT2RTXjeIQNUxBUQvahokbmrrF/bWVxx+gF/uqKttS4YZtKcnbkYTkZeVgHghm0XiXJH5VFVV8FlUluxKQhqZ8YZEgIbCmiYk7+giOJ7qaFrU8LM7IE1qU4YfvtKqqOdTYSpkgIbKChFgGaIQFkoQ0VBUgOzCCGQnLqWpgF2vIIFZDjRpCQln5ys+RtgnsqCoTKuMKt5hma6Prtg0SIFS+Gdtc7To=) format('woff2');}
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    
+    .L_ms {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: L_msPop 28s ease-out infinite backwards;
+    }
+    .L_m0{animation-delay: 0.00s}
+.L_m1{animation-delay: 0.06s}
+.L_m2{animation-delay: 0.12s}
+.L_m3{animation-delay: 0.18s}
+.L_m4{animation-delay: 0.24s}
+.L_m5{animation-delay: 0.30s}
+.L_m6{animation-delay: 0.36s}
+.L_m7{animation-delay: 0.42s}
+.L_m8{animation-delay: 0.48s}
+.L_m9{animation-delay: 0.54s}
+.L_m10{animation-delay: 0.60s}
+.L_m11{animation-delay: 0.66s}
+    
+    .L_tg, .L_pbody {
+      animation: L_pIn 28s ease-out infinite backwards;
+    }
+    .L_t0{animation-delay: 0.30s}
+.L_t1{animation-delay: 0.40s}
+.L_t2{animation-delay: 0.50s}
+    
+  
+    @keyframes L_msPop { 0.000% { opacity: 0; transform: scale(0.2); } 2.221%, 35.543% { opacity: 1; transform: scale(1); } 38.653%, 44.429% { opacity: 0; transform: scale(0.25); } 100% { opacity: 0; transform: scale(0.25); } }
+    @keyframes L_pIn { 0.000% { opacity: 0; transform: translateY(6px); } 2.666%, 35.543% { opacity: 1; transform: translateY(0); } 38.653%, 44.429% { opacity: 0; } 100% { opacity: 0; } }
+    
+    .D_ms {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: D_msPop 28s 14s ease-out infinite backwards;
+    }
+    .D_m0{animation-delay: 14.00s}
+.D_m1{animation-delay: 14.06s}
+.D_m2{animation-delay: 14.12s}
+.D_m3{animation-delay: 14.18s}
+.D_m4{animation-delay: 14.24s}
+.D_m5{animation-delay: 14.30s}
+.D_m6{animation-delay: 14.36s}
+.D_m7{animation-delay: 14.42s}
+.D_m8{animation-delay: 14.48s}
+.D_m9{animation-delay: 14.54s}
+.D_m10{animation-delay: 14.60s}
+.D_m11{animation-delay: 14.66s}
+    
+    .D_tg, .D_pbody {
+      animation: D_pIn 28s 14s ease-out infinite backwards;
+    }
+    .D_t0{animation-delay: 14.30s}
+.D_t1{animation-delay: 14.40s}
+.D_t2{animation-delay: 14.50s}
+    
+  
+    @keyframes D_msPop { 0.000% { opacity: 0; transform: scale(0.2); } 2.221%, 35.543% { opacity: 1; transform: scale(1); } 38.653%, 44.429% { opacity: 0; transform: scale(0.25); } 100% { opacity: 0; transform: scale(0.25); } }
+    @keyframes D_pIn { 0.000% { opacity: 0; transform: translateY(6px); } 2.666%, 35.543% { opacity: 1; transform: translateY(0); } 38.653%, 44.429% { opacity: 0; } 100% { opacity: 0; } }
+    
+    .gL { opacity: 1; animation: cycL 28s linear infinite; }
+    .gD { opacity: 0; animation: cycD 28s linear infinite; }
+    @keyframes cycL {
+      0%, 50.000% { opacity: 1; }
+      50.036%, 97.143% { opacity: 0; }
+      97.179%, 100% { opacity: 1; }
+    }
+    @keyframes cycD {
+      0%, 47.143% { opacity: 0; }
+      50.000%, 97.143% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+    @media (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) {
+      .gL { opacity: 0 !important; }
+      .gD { opacity: 1 !important; }
+    }
+  </style>
+  <g class="gL"><rect x="0.75" y="0.75" width="628.5" height="212.5" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+    <rect class="L_ms L_m2" x="564" y="22" width="11" height="11" rx="2.5" fill="#F7C6BF"/><rect class="L_ms L_m3" x="579" y="22" width="11" height="11" rx="2.5" fill="#F08A80"/><rect class="L_ms L_m5" x="549" y="37" width="11" height="11" rx="2.5" fill="#F7C6BF"/><rect class="L_ms L_m6" x="564" y="37" width="11" height="11" rx="2.5" fill="#F08A80"/><rect class="L_ms L_m7" x="579" y="37" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="L_ms L_m8" x="534" y="52" width="11" height="11" rx="2.5" fill="#F7C6BF"/><rect class="L_ms L_m9" x="549" y="52" width="11" height="11" rx="2.5" fill="#F08A80"/><rect class="L_ms L_m10" x="564" y="52" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="L_ms L_m11" x="579" y="52" width="11" height="11" rx="2.5" fill="#9A0B10"/>
+    <g class="L_pbody">
+      <rect x="34" y="34" width="16" height="16" rx="3.5" fill="none" stroke="#E1141A" stroke-width="2"/>
+      <rect x="39" y="39" width="6" height="6" rx="1" fill="#E1141A"/>
+      <text x="62" y="48" font-size="22" font-weight="700" fill="#1E0B0C">Lunaris</text>
+      <text x="34" y="88" font-size="14.5" fill="#7A5E5A">Game server source for a Dragon Ball online game.</text>
+      <rect x="282" y="163" width="12" height="12" rx="3" fill="#b07219"/>
+      <text x="301" y="173" font-size="13" fill="#1E0B0C">Java</text>
+    </g>
+    <g class="L_tg L_t0"><rect x="34" y="156" width="51" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/><text x="59.5" y="173" text-anchor="middle" font-size="12" fill="#7A5E5A">java</text></g><g class="L_tg L_t1"><rect x="93" y="156" width="106" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/><text x="146" y="173" text-anchor="middle" font-size="12" fill="#7A5E5A">game-server</text></g><g class="L_tg L_t2"><rect x="207" y="156" width="59" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/><text x="236.5" y="173" text-anchor="middle" font-size="12" fill="#7A5E5A">mysql</text></g>
+  </g>
+  <g class="gD"><rect x="0.75" y="0.75" width="628.5" height="212.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+    <rect class="D_ms D_m2" x="564" y="22" width="11" height="11" rx="2.5" fill="#5A0D12"/><rect class="D_ms D_m3" x="579" y="22" width="11" height="11" rx="2.5" fill="#9A1218"/><rect class="D_ms D_m5" x="549" y="37" width="11" height="11" rx="2.5" fill="#5A0D12"/><rect class="D_ms D_m6" x="564" y="37" width="11" height="11" rx="2.5" fill="#9A1218"/><rect class="D_ms D_m7" x="579" y="37" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="D_ms D_m8" x="534" y="52" width="11" height="11" rx="2.5" fill="#5A0D12"/><rect class="D_ms D_m9" x="549" y="52" width="11" height="11" rx="2.5" fill="#9A1218"/><rect class="D_ms D_m10" x="564" y="52" width="11" height="11" rx="2.5" fill="#E1141A"/><rect class="D_ms D_m11" x="579" y="52" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+    <g class="D_pbody">
+      <rect x="34" y="34" width="16" height="16" rx="3.5" fill="none" stroke="#E1141A" stroke-width="2"/>
+      <rect x="39" y="39" width="6" height="6" rx="1" fill="#E1141A"/>
+      <text x="62" y="48" font-size="22" font-weight="700" fill="#FBF3EC">Lunaris</text>
+      <text x="34" y="88" font-size="14.5" fill="#A98F8B">Game server source for a Dragon Ball online game.</text>
+      <rect x="282" y="163" width="12" height="12" rx="3" fill="#b07219"/>
+      <text x="301" y="173" font-size="13" fill="#FBF3EC">Java</text>
+    </g>
+    <g class="D_tg D_t0"><rect x="34" y="156" width="51" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="59.5" y="173" text-anchor="middle" font-size="12" fill="#A98F8B">java</text></g><g class="D_tg D_t1"><rect x="93" y="156" width="106" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="146" y="173" text-anchor="middle" font-size="12" fill="#A98F8B">game-server</text></g><g class="D_tg D_t2"><rect x="207" y="156" width="59" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="236.5" y="173" text-anchor="middle" font-size="12" fill="#A98F8B">mysql</text></g>
+  </g>
+</svg>
