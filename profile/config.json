@@ -1,0 +1,75 @@
+{
+  "username": "torudz",
+  "name": "DUCTRONG",
+  "role": "Full stack developer who ships with AI as a co-pilot.",
+  "location": "Dak Lak, Vietnam",
+  "photo": {
+    "path": "avatar.jpg",
+    "crop": { "left": 0.08, "top": 0.24, "width": 0.84, "height": 0.74 },
+    "backgroundRemoval": "flood-gray"
+  },
+  "about": [
+    { "message": "feat: building a Dragon Ball Online game server from scratch", "date": "today", "head": true },
+    { "message": "docs: learning to code the game and its website", "date": "this week" },
+    { "message": "release: shipped several scripts for Roblox games", "date": "last month" },
+    { "message": "init: first commit, started coding in 2023", "date": "2023" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Java", "icon": "java" },
+    { "name": "SQL", "icon": "sql" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Lua", "icon": "lua" },
+    { "name": "Roblox Studio", "icon": "robloxstudio" },
+    { "name": "Git", "icon": "git" },
+    { "name": "VS Code", "icon": "vscode" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+  "projects": [
+    {
+      "name": "Lunaris",
+      "url": "https://github.com/torudz/Lunaris",
+      "description": "Game server source for a Dragon Ball online game.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "tags": ["java", "game-server", "mysql"]
+    },
+    {
+      "name": "webnro",
+      "url": "https://github.com/torudz/webnro",
+      "description": "Website for the Dragon Ball online game: landing page, accounts and top-up.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "tags": ["php", "website", "mysql"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@torudz", "url": "https://github.com/torudz", "icon": "github" },
+    { "label": "Instagram", "handle": "@_dwc.trog_", "url": "https://www.instagram.com/_dwc.trog_", "icon": "instagram" },
+    { "label": "Facebook", "handle": "Facebook", "url": "https://www.facebook.com/share/1CgCpq31qj/", "icon": "facebook" },
+    { "label": "Email", "handle": "torudz10@gmail.com", "url": "mailto:torudz10@gmail.com", "icon": "mail" }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
