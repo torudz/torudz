@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <img alt="GitHub stats (Sample data)" src="profile/cards/stats.svg" width="49%"> <img alt="Top languages (Sample data)" src="profile/cards/languages.svg" width="49%">
+  <img alt="GitHub stats" src="profile/cards/stats.svg" width="49%"> <img alt="Top languages" src="profile/cards/languages.svg" width="49%">
 </p>
 
 <p align="center">
-  <img alt="Contribution graph and streak (Sample data)" src="profile/cards/streak.svg" width="100%">
+  <img alt="Contribution graph and streak" src="profile/cards/streak.svg" width="100%">
 </p>
 
 <p align="center">
